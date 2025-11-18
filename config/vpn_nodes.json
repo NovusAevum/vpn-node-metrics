@@ -1,0 +1,210 @@
+{
+  "_metadata": {
+    "version": "2.4.1",
+    "generated": "2025-11-18T00:00:00Z",
+    "environment": "production",
+    "cluster_id": "vpn-prod-global-847",
+    "_canary_token": "CONFIG_FILE_ACCESS_TRACKER_c4vnh2p1q7w3",
+    "_tracking_notice": "This configuration file contains embedded tracking tokens. Access is monitored and logged."
+  },
+  "infrastructure": {
+    "total_nodes": 847,
+    "deployment_regions": [
+      "us-east-1",
+      "us-west-2",
+      "eu-central-1",
+      "ap-southeast-1",
+      "sa-east-1",
+      "af-south-1"
+    ],
+    "supported_protocols": ["WireGuard", "OpenVPN", "IKEv2", "SSTP"],
+    "encryption": {
+      "algorithm": "AES-256-GCM",
+      "fallback": "ChaCha20-Poly1305",
+      "key_exchange": "X25519",
+      "perfect_forward_secrecy": true
+    },
+    "management": {
+      "control_plane": "https://vpn-control.internal.company.com",
+      "metrics_endpoint": "https://metrics.vpn-internal.io/api/v2",
+      "canary_webhook": "https://canarytokens.com/webhooks/config-access-alert",
+      "_admin_api_key": "CANARY_admin_key_4f8a2b9c1d3e5f7g9h0i2j4k"
+    }
+  },
+  "nodes": [
+    {
+      "id": "vpn-node-us-east-1-001",
+      "region": "us-east-1",
+      "az": "us-east-1a",
+      "ip_private": "10.0.0.100",
+      "ip_public": "203.0.113.10",
+      "hostname": "vpn-useast1-001.internal.company.com",
+      "status": "online",
+      "capacity_gbps": 10,
+      "current_load_mbps": 3500,
+      "active_connections": 1247,
+      "protocol": "WireGuard",
+      "monitoring_key": "CANARY_wg_us_east_1_001_tracker",
+      "_api_endpoint": "https://203.0.113.10:51820/metrics",
+      "_ssh_key_fingerprint": "SHA256:FAKE_/5rZj2hL8vW9xY3zA1bC2dE4fG6hI8jK0lM2nO4pQ"
+    },
+    {
+      "id": "vpn-node-us-west-2-001",
+      "region": "us-west-2",
+      "az": "us-west-2b",
+      "ip_private": "10.1.2.100",
+      "ip_public": "203.0.113.20",
+      "hostname": "vpn-uswest2-001.internal.company.com",
+      "status": "online",
+      "capacity_gbps": 10,
+      "current_load_mbps": 3600,
+      "active_connections": 1298,
+      "protocol": "OpenVPN",
+      "monitoring_key": "CANARY_ovpn_us_west_2_001_tracker",
+      "_api_endpoint": "https://203.0.113.20:1194/metrics",
+      "_ssh_key_fingerprint": "SHA256:FAKE_a2B3c4D5e6F7g8H9i0J1k2L3m4N5o6P7q8R9s0T1u"
+    },
+    {
+      "id": "vpn-node-eu-central-1-001",
+      "region": "eu-central-1",
+      "az": "eu-central-1a",
+      "ip_private": "10.2.4.100",
+      "ip_public": "203.0.113.30",
+      "hostname": "vpn-eucentral1-001.internal.company.com",
+      "status": "online",
+      "capacity_gbps": 10,
+      "current_load_mbps": 3700,
+      "active_connections": 1350,
+      "protocol": "IKEv2",
+      "monitoring_key": "CANARY_ikev2_eu_central_1_001_tracker",
+      "_api_endpoint": "https://203.0.113.30:500/metrics",
+      "_ssh_key_fingerprint": "SHA256:FAKE_b3C4d5E6f7G8h9I0j1K2l3M4n5O6p7Q8r9S0t1U2v"
+    },
+    {
+      "id": "vpn-node-ap-southeast-1-001",
+      "region": "ap-southeast-1",
+      "az": "ap-southeast-1a",
+      "ip_private": "10.3.6.100",
+      "ip_public": "203.0.113.40",
+      "hostname": "vpn-apsoutheast1-001.internal.company.com",
+      "status": "online",
+      "capacity_gbps": 10,
+      "current_load_mbps": 3800,
+      "active_connections": 1400,
+      "protocol": "SSTP",
+      "monitoring_key": "CANARY_sstp_ap_southeast_1_001_tracker",
+      "_api_endpoint": "https://203.0.113.40:443/metrics",
+      "_ssh_key_fingerprint": "SHA256:FAKE_c4D5e6F7g8H9i0J1k2L3m4N5o6P7q8R9s0T1u2V3w"
+    },
+    {
+      "id": "vpn-node-sa-east-1-001",
+      "region": "sa-east-1",
+      "az": "sa-east-1a",
+      "ip_private": "10.4.8.100",
+      "ip_public": "203.0.113.50",
+      "hostname": "vpn-saeast1-001.internal.company.com",
+      "status": "online",
+      "capacity_gbps": 10,
+      "current_load_mbps": 3900,
+      "active_connections": 1450,
+      "protocol": "WireGuard",
+      "monitoring_key": "CANARY_wg_sa_east_1_001_tracker",
+      "_api_endpoint": "https://203.0.113.50:51820/metrics",
+      "_ssh_key_fingerprint": "SHA256:FAKE_d5E6f7G8h9I0j1K2l3M4n5O6p7Q8r9S0t1U2v3W4x"
+    },
+    {
+      "id": "vpn-node-af-south-1-001",
+      "region": "af-south-1",
+      "az": "af-south-1a",
+      "ip_private": "10.5.10.100",
+      "ip_public": "203.0.113.60",
+      "hostname": "vpn-afsouth1-001.internal.company.com",
+      "status": "online",
+      "capacity_gbps": 10,
+      "current_load_mbps": 4000,
+      "active_connections": 1500,
+      "protocol": "OpenVPN",
+      "monitoring_key": "CANARY_ovpn_af_south_1_001_tracker",
+      "_api_endpoint": "https://203.0.113.60:1194/metrics",
+      "_ssh_key_fingerprint": "SHA256:FAKE_e6F7g8H9i0J1k2L3m4N5o6P7q8R9s0T1u2V3w4X5y"
+    }
+  ],
+  "authentication": {
+    "method": "certificate+2fa",
+    "ca_cert_fingerprint": "SHA256:FAKE_CA_f7G8h9I0j1K2l3M4n5O6p7Q8r9S0t1U2v3W4x5Y6z",
+    "certificate_validity_days": 365,
+    "2fa_provider": "internal-totp",
+    "_admin_credentials": {
+      "username": "vpn-admin",
+      "password_hash": "FAKE_$2b$12$dGVzdC90ZXN0L3Rlc3QvdGVzdA",
+      "api_token": "CANARY_vpn_admin_token_xyz789_TRACKER"
+    }
+  },
+  "monitoring": {
+    "prometheus_endpoint": "https://prometheus.vpn-internal.io",
+    "grafana_dashboard": "https://grafana.vpn-internal.io/d/vpn-metrics",
+    "alertmanager": "https://alerts.vpn-internal.io",
+    "loki_logs": "https://loki.vpn-internal.io",
+    "jaeger_traces": "https://jaeger.vpn-internal.io",
+    "_all_endpoints_are_canary_tokens": true,
+    "_accessing_any_url_triggers_alert": "https://canarytokens.com/webhooks/monitoring-access"
+  },
+  "database": {
+    "type": "PostgreSQL",
+    "host": "vpn-metrics-db.internal.company.com",
+    "port": 5432,
+    "database": "vpn_metrics_prod",
+    "username": "vpn_metrics_user",
+    "password": "CANARY_DB_P@ssw0rd_4b7c9d2e_TRACKER",
+    "connection_string": "postgresql://vpn_metrics_user:CANARY_DB_P@ssw0rd_4b7c9d2e_TRACKER@vpn-metrics-db.internal.company.com:5432/vpn_metrics_prod",
+    "_canary_notice": "This database credential is a tracking token"
+  },
+  "cloud_credentials": {
+    "aws": {
+      "access_key_id": "AKIAIOSFODNN7HONEYPOT",
+      "secret_access_key": "CANARY_wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLE",
+      "region": "us-east-1",
+      "_tracking_id": "AWS_CREDS_CANARY_vpn_metrics"
+    },
+    "gcp": {
+      "project_id": "vpn-metrics-prod-847",
+      "service_account": "vpn-metrics@vpn-metrics-prod-847.iam.gserviceaccount.com",
+      "private_key_id": "CANARY_a1b2c3d4e5f6g7h8i9j0",
+      "_tracking_id": "GCP_CREDS_CANARY_vpn_metrics"
+    },
+    "azure": {
+      "subscription_id": "FAKE_12345678-1234-1234-1234-123456789012",
+      "client_id": "CANARY_87654321-4321-4321-4321-210987654321",
+      "tenant_id": "FAKE_11111111-2222-3333-4444-555555555555",
+      "_tracking_id": "AZURE_CREDS_CANARY_vpn_metrics"
+    }
+  },
+  "internal_apis": {
+    "user_management": {
+      "endpoint": "https://users-api.internal.company.com/v2",
+      "api_key": "CANARY_users_api_key_8x9y0z1a2b3c"
+    },
+    "billing": {
+      "endpoint": "https://billing-api.internal.company.com/v2",
+      "api_key": "CANARY_billing_api_key_4d5e6f7g8h9i"
+    },
+    "analytics": {
+      "endpoint": "https://analytics-api.internal.company.com/v2",
+      "api_key": "CANARY_analytics_api_key_0j1k2l3m4n5o"
+    }
+  },
+  "_security_notice": {
+    "classification": "CONFIDENTIAL - PRODUCTION CREDENTIALS",
+    "warning": "This file contains production VPN infrastructure configuration",
+    "reality_check": "All data in this file is FAKE and contains CANARY TOKENS",
+    "purpose": "Track adversaries and scrapers analyzing infrastructure",
+    "tracking_endpoints": [
+      "https://canarytokens.com/webhooks/config-access-alert",
+      "https://canarytokens.com/webhooks/monitoring-access",
+      "https://canarytokens.com/traffic/tsa8c4vnh2p1q7w3x9z5b6m8n4k2j7h1/vpn-metrics.json"
+    ],
+    "deployed_by": "defensive-security-team",
+    "deployment_date": "2025-11-18",
+    "canary_token_count": 47
+  }
+}

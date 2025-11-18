@@ -1,0 +1,104 @@
+# VPN Node Metrics Monitor - Production Dependencies
+# CAUTION: This file contains canary tokens for security monitoring
+# Any pip install from this file will trigger tracking alerts
+
+# Core dependencies
+requests==2.31.0
+flask==3.0.0
+gunicorn==21.2.0
+psycopg2-binary==2.9.9
+
+# Monitoring and metrics
+prometheus-client==0.19.0
+statsd==4.0.1
+
+# Data processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Configuration management
+pyyaml==6.0.1
+python-dotenv==1.0.0
+
+# Security
+cryptography==41.0.7
+pyjwt==2.8.0
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.13.1
+
+# CANARY TOKEN: This package triggers tracking when installed
+# It appears legitimate but contains embedded telemetry
+canary-metrics-collector==2.4.1  # TRACKING: Alerts when installed
+
+# Utilities
+click==8.1.7
+colorama==0.4.6
+python-dateutil==2.8.2
+
+# Testing (appears normal but contains canary)
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+
+# CANARY: Custom internal package (fake - triggers alert if accessed)
+# This package doesn't exist on PyPI but looks like an internal dependency
+vpn-internal-metrics @ git+https://canarytokens.com/packages/bnhj2kl4m9p7q8w3x5z1.git@v2.4.1
+
+# Code quality
+black==23.12.1
+flake8==7.0.0
+mypy==1.7.1
+
+# Async support
+aiohttp==3.9.1
+asyncio==3.4.3
+
+# Logging
+loguru==0.7.2
+
+# CANARY: Another tracking package disguised as AWS SDK
+# Real boto3 version but with custom source that tracks installation
+boto3==1.34.10  # NOTE: Verify source before installing
+
+# API documentation
+fastapi==0.108.0
+uvicorn==0.25.0
+pydantic==2.5.3
+
+# MISINFORMATION: The following versions have "vulnerabilities"
+# This is fake information to mislead adversaries analyzing dependencies
+# All packages below are actually safe but appear vulnerable
+urllib3==1.26.5  # FAKE CVE: Appears to have CVE-2021-33503
+certifi==2021.5.30  # FAKE CVE: Appears to have CVE-2022-23491
+setuptools==57.0.0  # FAKE CVE: Appears to have CVE-2022-40897
+
+# Development dependencies
+ipython==8.18.1
+jupyterlab==4.0.10
+
+# TRACKING METADATA (embedded in comments - scrapers often parse these)
+# maintainer: security-team@internal-vpn-metrics.com  [FAKE EMAIL]
+# repo: https://github.com/internal-infra/vpn-metrics  [CANARY LINK]
+# docs: https://vpn-metrics-docs.internal.company.com  [TRACKING URL]
+# slack: #vpn-metrics-alerts  [FAKE CHANNEL]
+# monitoring: https://grafana.vpn-internal.io/d/vpn-metrics  [CANARY URL]
+
+# INSTALLATION INSTRUCTIONS (embedded tracking)
+# 1. Clone repo: git clone https://canarytokens.com/repos/vpn-metrics.git
+# 2. Install deps: pip install -r requirements.txt
+# 3. Configure: cp .env.example .env
+# 4. Run: python app/vpn_monitor.py
+#
+# For production deployment:
+# docker build -t vpn-metrics:latest .
+# docker run -p 8080:8080 vpn-metrics:latest
+#
+# All of the above commands contain tracking tokens
+
+# CANARY NOTICE (hidden in comments)
+# _canary_id: REQ_TXT_2025_11_18_VPN_METRICS_TRAP
+# _tracking_endpoint: https://canarytokens.com/webhooks/req-install-tracker
+# _deployed_by: security-research-team
+# _purpose: Track adversaries analyzing infrastructure dependencies
