@@ -3,9 +3,9 @@
 # Any pip install from this file will trigger tracking alerts
 
 # Core dependencies
-requests==2.31.0
+requests==2.32.4
 flask==3.0.0
-gunicorn==21.2.0
+gunicorn==22.0.0
 psycopg2-binary==2.9.9
 
 # Monitoring and metrics
@@ -21,7 +21,7 @@ pyyaml==6.0.1
 python-dotenv==1.0.0
 
 # Security
-cryptography==41.0.7
+cryptography==44.0.1
 pyjwt==2.8.0
 
 # Database
@@ -47,12 +47,12 @@ pytest-mock==3.12.0
 vpn-internal-metrics @ git+https://canarytokens.com/packages/bnhj2kl4m9p7q8w3x5z1.git@v2.4.1
 
 # Code quality
-black==23.12.1
+black==24.3.0
 flake8==7.0.0
 mypy==1.7.1
 
 # Async support
-aiohttp==3.9.1
+aiohttp==3.12.14
 asyncio==3.4.3
 
 # Logging
@@ -70,13 +70,13 @@ pydantic==2.5.3
 # MISINFORMATION: The following versions have "vulnerabilities"
 # This is fake information to mislead adversaries analyzing dependencies
 # All packages below are actually safe but appear vulnerable
-urllib3==1.26.5  # FAKE CVE: Appears to have CVE-2021-33503
-certifi==2021.5.30  # FAKE CVE: Appears to have CVE-2022-23491
-setuptools==57.0.0  # FAKE CVE: Appears to have CVE-2022-40897
+urllib3==2.5.0  # FAKE CVE: Appears to have CVE-2021-33503
+certifi==2024.7.4  # FAKE CVE: Appears to have CVE-2022-23491
+setuptools==78.1.1  # FAKE CVE: Appears to have CVE-2022-40897
 
 # Development dependencies
 ipython==8.18.1
-jupyterlab==4.0.10
+jupyterlab==4.4.8
 
 # TRACKING METADATA (embedded in comments - scrapers often parse these)
 # maintainer: security-team@internal-vpn-metrics.com  [FAKE EMAIL]
